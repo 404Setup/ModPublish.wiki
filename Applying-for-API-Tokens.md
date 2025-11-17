@@ -2,9 +2,9 @@
 
 Apply for an API key from [Pats](https://modrinth.com/settings/pats) and set permissions as shown in the images
 
-![Modrinth Pats](image/modrinth_token_page.png)
+![Modrinth Pats](https://github.com/404Setup/ModPublish/blob/master/image/modrinth_token_page.png?raw=true)
 
-![Modrinth Pats](image/modrinth_token_page_2.png)
+![Modrinth Pats]((https://github.com/404Setup/ModPublish/blob/master/image/modrinth_token_page_2.png?raw=true)
 After clicking `Create PAT`, click to copy the API Token starting with `mrp_`, save it and fill it into the ModPublish
 settings.
 
@@ -14,7 +14,7 @@ For Curseforge, you need to apply for two Tokens: **API Token** and **Studio Tok
 
 Apply for **Studio Token** from [here](https://console.curseforge.com/?#/api-keys)
 
-![Curseforge Studio Token](image/curseforge_studio_token.png)
+![Curseforge Studio Token]((https://github.com/404Setup/ModPublish/blob/master/image/curseforge_studio_token.png?raw=true)
 
 If the API Token is not displayed after registration, please leave and return to this page after a few minutes. It will
 be used for dependency validation.
@@ -27,7 +27,7 @@ will be used for file uploads and version creation.
 Please apply from [Fine-grained personal access tokens](https://github.com/settings/personal-access-tokens) and
 configure permissions as shown in the image.
 
-![Github PAT](image/github_token.png)
+![Github PAT]((https://github.com/404Setup/ModPublish/blob/master/image/github_token.png?raw=true)
 
 Token should start with `github_pat_`.
 
