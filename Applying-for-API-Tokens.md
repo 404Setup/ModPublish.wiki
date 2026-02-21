@@ -43,6 +43,15 @@ IDEA: `Settings | Tools | ModPublish: Global Settings`
 You also need to add ModIDs in `Project | Tools | Configure ModPublish for Project`. The `API Token` you fill in here
 will override the global `API Token`.
 
+# Get ModID
+The ModID here is not the modid used by your mod in fabric/forge/neoforge, but refers to the project ID of your mod on modrinth and curseforge.
+
+## Modrinth
+![Modrinth ProjectID](https://github.com/404Setup/ModPublish/blob/master/image/get_modrinth_modid.png?raw=true)
+
+## CurseForge
+![CurseForge ProjectID](https://github.com/404Setup/ModPublish/blob/master/image/get_curseforge_modid.png?raw=true)
+
 # About API Token Security
 
 I cannot completely guarantee its security. What you need to do is not share the following information with others:
