@@ -19,7 +19,7 @@ Apply for **Studio Token** from [here](https://console.curseforge.com/?#/api-key
 If the API Token is not displayed after registration, please leave and return to this page after a few minutes. It will
 be used for dependency validation.
 
-Apply for **API Token** from [here](https://legacy.curseforge.com/account/api-tokens), they are similar to UUIDs. It
+Apply for **API Token** from [here](https://authors.curseforge.com/#/settings/api-tokens), they are similar to UUIDs. It
 will be used for file uploads and version creation.
 
 ## Github
